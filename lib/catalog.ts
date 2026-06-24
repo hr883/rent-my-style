@@ -181,6 +181,22 @@ export const products: Product[] = [
   },
 ];
 
+const womensProductSlugs = [
+  "mirror-work-lehenga",
+  "maroon-bodycon-gown",
+  "champagne-cocktail-saree",
+  "emerald-anarkali",
+];
+
+const mensProductSlugs = [
+  "silver-patterned-blazer",
+  "cream-embroidered-sherwani",
+  "off-white-dhoti-set",
+  "velvet-bandhgala",
+];
+
+const allProductSlugs = [...womensProductSlugs, ...mensProductSlugs];
+
 export const collections: Collection[] = [
   {
     slug: "womens-wear",
@@ -188,12 +204,7 @@ export const collections: Collection[] = [
     subtitle: "For Her",
     description: "Lehengas, gowns, sarees, anarkalis and accessories for every celebration.",
     image: images.bride,
-    productSlugs: [
-      "mirror-work-lehenga",
-      "maroon-bodycon-gown",
-      "champagne-cocktail-saree",
-      "emerald-anarkali",
-    ],
+    productSlugs: womensProductSlugs,
   },
   {
     slug: "mens-wear",
@@ -201,12 +212,7 @@ export const collections: Collection[] = [
     subtitle: "For Him",
     description: "Sherwanis, bandhgalas, kurtas and refined formalwear for modern celebrations.",
     image: images.groom,
-    productSlugs: [
-      "silver-patterned-blazer",
-      "cream-embroidered-sherwani",
-      "off-white-dhoti-set",
-      "velvet-bandhgala",
-    ],
+    productSlugs: mensProductSlugs,
   },
   {
     slug: "new-arrivals",
@@ -289,6 +295,54 @@ export const collections: Collection[] = [
     productSlugs: ["emerald-anarkali"],
   },
   {
+    slug: "indo-western",
+    title: "Indo-Western",
+    subtitle: "Modern festive",
+    description: "Fusion silhouettes for cocktails, sangeets and modern wedding events.",
+    image: images.editorial,
+    productSlugs: ["maroon-bodycon-gown", "champagne-cocktail-saree", "emerald-anarkali"],
+  },
+  {
+    slug: "earrings",
+    title: "Earrings",
+    subtitle: "Accessory edit",
+    description: "Statement earrings paired with womens rental looks for every event.",
+    image: images.detail,
+    productSlugs: womensProductSlugs,
+  },
+  {
+    slug: "necklaces",
+    title: "Necklaces",
+    subtitle: "Accessory edit",
+    description: "Necklaces styled for lehengas, sarees, gowns and anarkalis.",
+    image: images.bride,
+    productSlugs: womensProductSlugs,
+  },
+  {
+    slug: "bangles",
+    title: "Bangles",
+    subtitle: "Accessory edit",
+    description: "Ceremony-ready bangles and bracelet pairings for festive rentals.",
+    image: images.party,
+    productSlugs: ["mirror-work-lehenga", "emerald-anarkali", "champagne-cocktail-saree"],
+  },
+  {
+    slug: "clutches",
+    title: "Clutches",
+    subtitle: "Accessory edit",
+    description: "Evening clutches selected for cocktail, reception and party outfits.",
+    image: images.editorial,
+    productSlugs: ["maroon-bodycon-gown", "champagne-cocktail-saree", "mirror-work-lehenga"],
+  },
+  {
+    slug: "headwear",
+    title: "Headwear",
+    subtitle: "Accessory edit",
+    description: "Hair accessories, veils and occasion accents for statement styling.",
+    image: images.portrait,
+    productSlugs: womensProductSlugs,
+  },
+  {
     slug: "sherwanis",
     title: "Sherwanis",
     subtitle: "Ceremony ready",
@@ -303,6 +357,70 @@ export const collections: Collection[] = [
     description: "Structured formalwear for evening events and receptions.",
     image: images.groom,
     productSlugs: ["velvet-bandhgala", "silver-patterned-blazer"],
+  },
+  {
+    slug: "tuxedos",
+    title: "Tuxedos",
+    subtitle: "Black-tie formals",
+    description: "Dinner jackets and formal evening looks for reception and black-tie nights.",
+    image: images.groom,
+    productSlugs: ["silver-patterned-blazer", "velvet-bandhgala"],
+  },
+  {
+    slug: "kurtas",
+    title: "Kurtas",
+    subtitle: "Festive comfort",
+    description: "Kurta and dhoti sets for mehendi, puja and daytime ceremony dressing.",
+    image: images.couple,
+    productSlugs: ["off-white-dhoti-set", "cream-embroidered-sherwani"],
+  },
+  {
+    slug: "suits",
+    title: "Suits",
+    subtitle: "Tailored polish",
+    description: "Suits and blazer-led formalwear for parties, cocktails and receptions.",
+    image: images.groom,
+    productSlugs: ["silver-patterned-blazer", "velvet-bandhgala"],
+  },
+  {
+    slug: "safas",
+    title: "Safas",
+    subtitle: "Accessory edit",
+    description: "Mens safa and turban pairings for wedding and baraat styling.",
+    image: images.detail,
+    productSlugs: mensProductSlugs,
+  },
+  {
+    slug: "brooches",
+    title: "Brooches",
+    subtitle: "Accessory edit",
+    description: "Brooch accents styled with sherwanis, bandhgalas and formal jackets.",
+    image: images.groom,
+    productSlugs: mensProductSlugs,
+  },
+  {
+    slug: "pocket-squares",
+    title: "Pocket Squares",
+    subtitle: "Accessory edit",
+    description: "Pocket squares for crisp reception and cocktail menswear.",
+    image: images.editorial,
+    productSlugs: ["silver-patterned-blazer", "velvet-bandhgala"],
+  },
+  {
+    slug: "stoles",
+    title: "Stoles",
+    subtitle: "Accessory edit",
+    description: "Formal stoles and drapes for ceremonial menswear pairings.",
+    image: images.detail,
+    productSlugs: ["cream-embroidered-sherwani", "off-white-dhoti-set", "velvet-bandhgala"],
+  },
+  {
+    slug: "cufflinks",
+    title: "Cufflinks",
+    subtitle: "Accessory edit",
+    description: "Cufflinks and small finishing details for tailored rental looks.",
+    image: images.groom,
+    productSlugs: mensProductSlugs,
   },
   {
     slug: "wedding",
@@ -336,6 +454,22 @@ export const collections: Collection[] = [
     image: images.editorial,
     productSlugs: ["champagne-cocktail-saree", "cream-embroidered-sherwani", "velvet-bandhgala"],
   },
+  {
+    slug: "engagement",
+    title: "Engagement",
+    subtitle: "Ring ceremony",
+    description: "Elegant outfits for engagement, roka and close-family celebration moments.",
+    image: images.party,
+    productSlugs: ["emerald-anarkali", "velvet-bandhgala", "mirror-work-lehenga"],
+  },
+  {
+    slug: "black-tie",
+    title: "Black Tie",
+    subtitle: "Formal evening",
+    description: "Sharp rentals for black-tie dinners, receptions and evening party codes.",
+    image: images.groom,
+    productSlugs: ["silver-patterned-blazer", "maroon-bodycon-gown", "champagne-cocktail-saree"],
+  },
 ];
 
 export const navItems: NavItem[] = [
@@ -363,17 +497,17 @@ export const megaMenus: Record<MegaKey, MegaMenu> = {
           link("Gowns"),
           link("Sarees"),
           link("Anarkalis"),
-          link("Indo-Western", "/collections/womens-wear"),
+          link("Indo-Western"),
         ],
       },
       {
         heading: "Accessories",
         links: [
-          link("Earrings", "/collections/womens-wear"),
-          link("Necklaces", "/collections/womens-wear"),
-          link("Bangles", "/collections/womens-wear"),
-          link("Clutches", "/collections/womens-wear"),
-          link("Headwear", "/collections/womens-wear"),
+          link("Earrings"),
+          link("Necklaces"),
+          link("Bangles"),
+          link("Clutches"),
+          link("Headwear"),
         ],
       },
       {
@@ -398,19 +532,19 @@ export const megaMenus: Record<MegaKey, MegaMenu> = {
         links: [
           link("Sherwanis"),
           link("Bandhgalas"),
-          link("Tuxedos", "/collections/mens-wear"),
-          link("Kurtas", "/collections/mens-wear"),
-          link("Suits", "/collections/mens-wear"),
+          link("Tuxedos"),
+          link("Kurtas"),
+          link("Suits"),
         ],
       },
       {
         heading: "Accessories",
         links: [
-          link("Safas", "/collections/mens-wear"),
-          link("Brooches", "/collections/mens-wear"),
-          link("Pocket Squares", "/collections/mens-wear"),
-          link("Stoles", "/collections/mens-wear"),
-          link("Cufflinks", "/collections/mens-wear"),
+          link("Safas"),
+          link("Brooches"),
+          link("Pocket Squares"),
+          link("Stoles"),
+          link("Cufflinks"),
         ],
       },
       {
@@ -419,7 +553,7 @@ export const megaMenus: Record<MegaKey, MegaMenu> = {
           link("Wedding"),
           link("Reception"),
           link("Sangeet"),
-          link("Black Tie", "/collections/mens-wear"),
+          link("Black Tie"),
           link("Party Edit", "/collections/party-edit"),
         ],
       },
@@ -524,6 +658,11 @@ export const infoPages = [
     body: "We use your information to process rentals, coordinate delivery, support fittings and improve the service.",
   },
   {
+    slug: "why-rent-for-a-cause",
+    title: "Why Rent For A Cause",
+    body: "Join our program to lend your wardrobe and support sustainable fashion. Earn from rentals while helping good causes.",
+  },
+  {
     slug: "cookie-policy",
     title: "Cookie Policy",
     body: "Cookies help us remember preferences, analyze traffic and improve browsing across the store.",
@@ -545,11 +684,47 @@ export const footerLinks = [
 
 export const productPath = (product: Product) => `/products/${product.slug}`;
 
+export const titleFromSlug = (slug: string) =>
+  slug
+    .split("-")
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+
 export const getProduct = (slug: string) =>
   products.find((product) => product.slug === slug);
 
 export const getCollection = (slug: string) =>
   collections.find((collection) => collection.slug === slug);
+
+export const makeCollectionFallback = (slug: string): Collection => {
+  const normalizedSlug = slugify(slug || "new-arrivals");
+  const title = titleFromSlug(normalizedSlug);
+  const lowerTitle = title.toLowerCase();
+  const looks =
+    lowerTitle.includes("men") ||
+    lowerTitle.includes("tuxedo") ||
+    lowerTitle.includes("kurta") ||
+    lowerTitle.includes("safa") ||
+    lowerTitle.includes("cufflink")
+      ? mensProductSlugs
+      : lowerTitle.includes("earring") ||
+          lowerTitle.includes("necklace") ||
+          lowerTitle.includes("bangle") ||
+          lowerTitle.includes("clutch") ||
+          lowerTitle.includes("headwear")
+        ? womensProductSlugs
+        : allProductSlugs;
+
+  return {
+    slug: normalizedSlug,
+    title,
+    subtitle: "Curated demo edit",
+    description: `${title} rental pieces, styling filters and demo products for this category.`,
+    image: images.rack,
+    productSlugs: looks,
+  };
+};
 
 export const getCollectionProducts = (collection: Collection) =>
   collection.productSlugs

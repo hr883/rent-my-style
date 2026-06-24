@@ -151,11 +151,9 @@ function Logo() {
 function ProductCard({
   product,
   onQuickView,
-  onAdd,
 }: {
   product: Product;
   onQuickView: (product: Product) => void;
-  onAdd: (product: Product) => void;
 }) {
   return (
     <article className="product-card">
@@ -184,10 +182,10 @@ function ProductCard({
       <Link className="plain-product-action" href={productPath(product)}>
         View details
       </Link>
-      <button className="plain-product-action" type="button" onClick={() => onAdd(product)}>
+      <Link className="plain-product-action" href={`/cart?item=${product.slug}`}>
         <ShoppingBag size={16} aria-hidden="true" />
         Add to lease
-      </button>
+      </Link>
     </article>
   );
 }
@@ -414,7 +412,7 @@ export default function Home() {
             <Link className="dark-cta" href="/collections/new-arrivals">
               Rent Now
             </Link>
-            <ProductCard product={products[0]} onQuickView={openQuickView} onAdd={addToCart} />
+            <ProductCard product={products[0]} onQuickView={openQuickView} />
           </div>
           <div className="feature-image">
             <FashionImage src={images.party} alt="Latest rental collection" sizes="(max-width: 900px) 100vw, 50vw" />
@@ -439,7 +437,7 @@ export default function Home() {
             <Link className="dark-cta" href="/collections/party-edit">
               Rent Now
             </Link>
-            <ProductCard product={products[1]} onQuickView={openQuickView} onAdd={addToCart} />
+            <ProductCard product={products[1]} onQuickView={openQuickView} />
           </div>
           <div className="feature-image">
             <FashionImage src={images.detail} alt="Designer outfit detail" sizes="(max-width: 900px) 100vw, 50vw" />
@@ -465,8 +463,8 @@ export default function Home() {
               Rent Now
             </Link>
             <div className="mini-product-grid">
-              <ProductCard product={products[2]} onQuickView={openQuickView} onAdd={addToCart} />
-              <ProductCard product={products[3]} onQuickView={openQuickView} onAdd={addToCart} />
+              <ProductCard product={products[2]} onQuickView={openQuickView} />
+              <ProductCard product={products[3]} onQuickView={openQuickView} />
             </div>
           </div>
           <div className="feature-image">
@@ -596,7 +594,7 @@ export default function Home() {
           <div className="search-results">
             {searchResults.length ? (
               searchResults.map((product) => (
-                <button key={product.name} type="button" onClick={() => openQuickView(product)}>
+                <Link key={product.name} href={productPath(product)} onClick={() => setPanel(null)}>
                   <span className="search-thumb">
                     <FashionImage src={product.image} alt={product.name} sizes="86px" />
                   </span>
@@ -604,7 +602,7 @@ export default function Home() {
                     <strong>{product.name}</strong>
                     <small>{product.price}</small>
                   </span>
-                </button>
+                </Link>
               ))
             ) : (
               <p>No results found.</p>
