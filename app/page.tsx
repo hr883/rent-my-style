@@ -448,7 +448,7 @@ export default function Home() {
           <div>
             <h2>The Rent My Style Blog</h2>
             <p>The latest in fashion, fit and repeat-worthy dressing.</p>
-            <Link className="outline-cta" href="/blog">
+            <Link className="dark-cta" href="/blog">
               Read Now
             </Link>
           </div>
